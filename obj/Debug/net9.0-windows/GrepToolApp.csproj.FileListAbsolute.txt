@@ -1,0 +1,14 @@
+C:\Users\PC\OneDrive\Masaüstü\gorsel_sistem_final\GrepTool\GrepToolApp\bin\Debug\net9.0-windows\GrepToolApp.exe
+C:\Users\PC\OneDrive\Masaüstü\gorsel_sistem_final\GrepTool\GrepToolApp\bin\Debug\net9.0-windows\GrepToolApp.deps.json
+C:\Users\PC\OneDrive\Masaüstü\gorsel_sistem_final\GrepTool\GrepToolApp\bin\Debug\net9.0-windows\GrepToolApp.runtimeconfig.json
+C:\Users\PC\OneDrive\Masaüstü\gorsel_sistem_final\GrepTool\GrepToolApp\bin\Debug\net9.0-windows\GrepToolApp.dll
+C:\Users\PC\OneDrive\Masaüstü\gorsel_sistem_final\GrepTool\GrepToolApp\bin\Debug\net9.0-windows\GrepToolApp.pdb
+C:\Users\PC\OneDrive\Masaüstü\gorsel_sistem_final\GrepTool\GrepToolApp\obj\Debug\net9.0-windows\GrepToolApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\OneDrive\Masaüstü\gorsel_sistem_final\GrepTool\GrepToolApp\obj\Debug\net9.0-windows\GrepToolApp.AssemblyInfoInputs.cache
+C:\Users\PC\OneDrive\Masaüstü\gorsel_sistem_final\GrepTool\GrepToolApp\obj\Debug\net9.0-windows\GrepToolApp.AssemblyInfo.cs
+C:\Users\PC\OneDrive\Masaüstü\gorsel_sistem_final\GrepTool\GrepToolApp\obj\Debug\net9.0-windows\GrepToolApp.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Masaüstü\gorsel_sistem_final\GrepTool\GrepToolApp\obj\Debug\net9.0-windows\GrepToolApp.dll
+C:\Users\PC\OneDrive\Masaüstü\gorsel_sistem_final\GrepTool\GrepToolApp\obj\Debug\net9.0-windows\refint\GrepToolApp.dll
+C:\Users\PC\OneDrive\Masaüstü\gorsel_sistem_final\GrepTool\GrepToolApp\obj\Debug\net9.0-windows\GrepToolApp.pdb
+C:\Users\PC\OneDrive\Masaüstü\gorsel_sistem_final\GrepTool\GrepToolApp\obj\Debug\net9.0-windows\GrepToolApp.genruntimeconfig.cache
+C:\Users\PC\OneDrive\Masaüstü\gorsel_sistem_final\GrepTool\GrepToolApp\obj\Debug\net9.0-windows\ref\GrepToolApp.dll
